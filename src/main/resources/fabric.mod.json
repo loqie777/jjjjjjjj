@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "krampus",
+  "version": "${version}",
+  "name": "Krampus: Lord of Frost",
+  "description": "A New Year boss fight.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.krampus.KrampusMod"], "client": ["dev.krampus.client.KrampusClient"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
